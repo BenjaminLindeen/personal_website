@@ -44,7 +44,7 @@ const experiences: Experience[] = [
         company: 'MultiTech',
         role: 'Software Engineering Intern',
         location: 'Mounds View, MN',
-        period: 'May 2024 – Aug 2024',
+        period: 'Jun 2024 – Aug 2024',
         description: [
             'Performed software/hardware validation with wide area network gateways and next-generation IoT sensors',
             'Developed an analyzer dashboard with a small cross-functional team and presented it to senior leadership',
@@ -56,7 +56,7 @@ const experiences: Experience[] = [
         company: 'University of Minnesota',
         role: 'Associate System Administrator',
         location: 'Minneapolis, MN',
-        period: 'May 2023 – Aug 2023',
+        period: 'Jun 2023 – Aug 2023',
         description: [
             'Managed and optimized over 100 Linux servers and clients used for economics and psychology research',
             'Maintained system uptime and upgraded software support through Chef Workstation & GitHub Enterprise',
