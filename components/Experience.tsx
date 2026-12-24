@@ -21,9 +21,8 @@ const experiences: Experience[] = [
         description: [
             'Served as the technical liaison to an entire corporate AE team, transforming client objectives into security solutions',
             'Translated technical capabilities to business outcomes by delivering tailored product demos for prospective clients',
-            'Drove $2.8 million annually in new logo client ARR, supporting deals throughout the technical side of the sales cycle',
-            'Enabled secure AI adoption for corporate clients by architecting data governance solutions that protect sensitive\n' +
-            'information from exposure to agentic AI/LLM systems\n'
+            'Supported $2.8M in new-logo ARR, driving the technical conversation of deals throughout the sales cycle',
+            'Enabled secure AI adoption for corporate clients by architecting data governance solutions that protect sensitive information from exposure to agentic AI/LLM systems'
         ],
         tags: ['Enterprise Software', 'Technical Demos', 'Cyber Security & Data Control'],
     },
@@ -33,10 +32,10 @@ const experiences: Experience[] = [
         location: 'Medina, MN',
         period: 'Aug 2025 – Jul 2026',
         description: [
-            'Served as primary liaison between enterprise clients and engineering teams on projects from $250,000 - $1 Million',
+            'Led customer delivery of $250K–$1M software/hardware projects, bridging enterprise clients and internal engineers',
             'Managed project tasks in an Agile environment, ensuring on-time delivery of proprietary Monarch DGM software',
-            'Supported regulatory compliance by applying data-informed decision-making for critical renewable electric energy',
-            'Managed software and hardware deployments across enterprise clients such as Exelon and Xpansiv, balancing competing priorities and coordinating cross-functional stakeholders',
+            'Configured digital grid management controls to NERC CIP compliance standards for critical renewable energy',
+            'Supported clients including Exelon and Xpansiv, coordinating financial/governance cross-functional stakeholders',
         ],
         tags: ['Enterprise Software', 'Cross-functional Engineering', 'Renewable Energy Infrastructure'],
     },
@@ -46,9 +45,8 @@ const experiences: Experience[] = [
         location: 'Mounds View, MN',
         period: 'Jun 2024 – Aug 2024',
         description: [
-            'Performed software/hardware validation with wide area network gateways and next-generation IoT sensors',
-            'Developed an analyzer dashboard with a small cross-functional team and presented it to senior leadership',
-            'The project was deemed worthy for use in production with clients such as Ecolab, Chipotle, and Target',
+            'Validated hardware and software on next generation wide-area network gateways and IoT sensors',
+            'Built an analyzer dashboard with a 3-person cross-functional team and presented it to senior leadership; adopted in production for clients including Ecolab, Chipotle and Target',
         ],
         tags: ['Enterprise Hardware & Software', 'Fullstack Development', 'IoT'],
     },
@@ -58,9 +56,8 @@ const experiences: Experience[] = [
         location: 'Minneapolis, MN',
         period: 'Jun 2023 – Aug 2023',
         description: [
-            'Managed and optimized over 100 Linux servers and clients used for economics and psychology research',
-            'Maintained system uptime and upgraded software support through Chef Workstation & GitHub Enterprise',
             'Documented complex internal procedures and created intuitive tutorials for user comprehension',
+            'Administered 100+ Linux servers and clients supporting economics and psychology research, automating configuration with Chef and GitHub Enterprise',
         ],
         tags: ['Distributed Computer Infrastructure', 'System Administration', 'Psychology and Economics Research'],
     },
@@ -70,9 +67,8 @@ const experiences: Experience[] = [
         location: 'St. Louis Park, MN',
         period: 'Oct 2020 – Jun 2021',
         description: [
-            'Provided outstanding service and purchase advice for tech customers during the market frenzies of COVID-19',
-            'Smashed the sales target of 6% and achieved a 20% lifetime conversion rate on in-store extended warranties',
-            'Personally generated five figures of revenue in less than one month and was ranked as the number 1 storewide and in the top 5 nationwide during the 2020 holiday sales special',
+            'Ranked #1 in-store and top 5 nationwide in 2020 holiday sales, generating five figures of profit in under a month',
+            'Reached a daily 20% average conversion rate against a 6% target on in-store extended-warranties',
         ],
         tags: ['Computer Electronics', 'Sales', 'Retail'],
     },

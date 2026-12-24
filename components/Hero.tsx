@@ -31,7 +31,7 @@ export default function Hero() {
               </span>
                         </h1>
                         <p className="mb-2 text-lg text-slate-400 sm:text-xl">
-                            Junior Sales Engineer
+                            Corporate Sales Engineer
                             <span className="mx-2 text-slate-600">·</span>
                             <span className="text-slate-300">Kiteworks</span>
                         </p>

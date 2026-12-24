@@ -7,11 +7,11 @@ const inter = Inter({ subsets: ['latin'], display: 'swap' })
 export const metadata: Metadata = {
   title: 'Benjamin Lindeen — Sales Engineer & CS Graduate',
   description:
-    'Personal portfolio of Benjamin Lindeen — Junior Sales Engineer at Kiteworks and Computer Science graduate from the University of Minnesota.',
+    'Personal portfolio of Benjamin Lindeen — Corporate Sales Engineer at Kiteworks and Computer Science graduate from the University of Minnesota.',
   authors: [{ name: 'Benjamin Lindeen' }],
   openGraph: {
     title: 'Benjamin Lindeen',
-    description: 'Junior Sales Engineer & CS Graduate',
+    description: 'Corporate Sales Engineer & CS Graduate',
     url: 'https://benjaminlindeen.com',
     siteName: 'Benjamin Lindeen',
     type: 'website',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Benjamin Lindeen',
-    description: 'Junior Sales Engineer & CS Graduate',
+    description: 'Corporate Sales Engineer & CS Graduate',
   },
 }
 

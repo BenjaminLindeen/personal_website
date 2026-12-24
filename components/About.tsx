@@ -18,7 +18,7 @@ export default function About() {
                             technology intersects with organizations and society.
                         </p>
                         <p>
-                            Currently working as a Junior Sales Engineer at Kiteworks, I
+                            Currently working as a Corporate Sales Engineer at Kiteworks, I
                             bridge the gap between complex technical solutions and customer needs.
                         </p>
                     </div>
